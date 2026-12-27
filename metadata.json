@@ -1,0 +1,6 @@
+{
+  "name": "Nakshatra",
+  "description": "Multilingual South Indian matrimony app in Kannada, English, Hindi, and Marathi with local profiles, search filters, favorites, and WhatsApp contact.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

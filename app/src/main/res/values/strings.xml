@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Nakshatra</string>
+    <string name="cd_nakshatra_logo">Nakshatra logo</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_favorite_add">Save profile</string>
+    <string name="cd_favorite_remove">Remove from saved</string>
+    <string name="cd_language">Change language</string>
+    <string name="cd_profile_photo">Profile photo</string>
+    <string name="cd_upload_photo">Upload profile photo</string>
+    <string name="cd_ganesha_welcome">Lord Ganesha auspicious welcome illustration</string>
+</resources>

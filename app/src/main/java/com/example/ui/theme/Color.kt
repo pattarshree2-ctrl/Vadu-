@@ -1,0 +1,65 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Shared Festive Gold & Auspicious Accents
+val GoldBright = Color(0xFFFFE57F)
+val GoldPrimary = Color(0xFFFFB300)
+val GoldDeep = Color(0xFFE08A00)
+val GoldAntique = Color(0xFFC5942E)
+val GoldCream = Color(0xFFFFF3C4)
+val SaffronRich = Color(0xFFE65100)
+val SaffronBright = Color(0xFFFF8F00)
+val SaffronLight = Color(0xFFFFD180)
+val WarmCream = Color(0xFFFFF8E1)
+val WarmIvory = Color(0xFFFFF3E0)
+val MaroonTitle = Color(0xFF8B1018)
+val RubyHeart = Color(0xFF9B1237)
+val UmberSubtitle = Color(0xFF7D3B00)
+
+// Screen 2 - Home (Teal & Mint)
+val TealHeader = Color(0xFF006B63)
+val TealHeaderDeep = Color(0xFF004D47)
+val TealAccent = Color(0xFF00796B)
+val MintBackground = Color(0xFFE8FBF5)
+val MintBackgroundBottom = Color(0xFFF4FFFC)
+val BrideChipBg = Color(0xFFFCE4EC)
+val BrideChipAccent = Color(0xFFC2185B)
+val GroomChipBg = Color(0xFFE0F2F1)
+val GroomChipAccent = Color(0xFF00695C)
+
+// Screen 3 - Search (Royal Blue & Sky)
+val RoyalBlueHeader = Color(0xFF0D338F)
+val RoyalBluePrimary = Color(0xFF1746C7)
+val SkyBackground = Color(0xFFE8F4FF)
+val SkyFieldBorder = Color(0xFF90B4E8)
+
+// Screen 4 - Biodata (Royal Purple & Lavender)
+val PurpleHeader = Color(0xFF6B1FA8)
+val PurplePrimary = Color(0xFF7624B7)
+val PurpleDeepText = Color(0xFF531285)
+val LavenderBackground = Color(0xFFF5EAFF)
+val WhatsAppGreen = Color(0xFF008B45)
+val WhatsAppGreenBright = Color(0xFF00B85A)
+
+// Screen 5 - Saved (Crimson Magenta & Blush)
+val CrimsonHeader = Color(0xFFB30F52)
+val CrimsonPrimary = Color(0xFFD41467)
+val BlushBackground = Color(0xFFFFEDF4)
+val HeartPink = Color(0xFFE91E63)
+
+// Screen 6 - Registration (Deep Navy & Glowing Cyan)
+val NavyHeader = Color(0xFF072149)
+val NavyDeep = Color(0xFF051836)
+val NavySurface = Color(0xFF0E2F63)
+val NavyFieldBg = Color(0xFF0C2A57)
+val NavyFieldBorder = Color(0xFF4772A8)
+val CyanGlow = Color(0xFF00E5D1)
+val CyanButtonEnd = Color(0xFF009FA8)
+
+// Neutral Card Surfaces
+val SurfaceWhite = Color(0xFFFFFFFF)
+val TextPrimaryDark = Color(0xFF1B1F24)
+val TextSecondaryMuted = Color(0xFF596573)
+val DividerSubtle = Color(0xFFE6E9EE)
+val ErrorCoral = Color(0xFFFF8A80)
